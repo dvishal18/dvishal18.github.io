@@ -1,7 +1,8 @@
+@font-face { font-family: "Schibsted Grotesk"; src: url("schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
 :root { --paper: #fff; --ink: #14213d; --soft: #4d5872; --line: #d9deea; --hoodie: #ffc629; --link: #1d4ed8; }
 @media (prefers-color-scheme: dark) { :root { --paper: #111a30; --ink: #f2f5fc; --soft: #b3bdd4; --line: #33405f; --link: #9dbbff; } }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 main, footer, .in { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem; }
 a { color: var(--link); text-underline-offset: 0.2em; }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
@@ -15,3 +16,42 @@ p { margin: 0 0 1rem; }
 .app { border-top: 3px solid var(--ink); padding-top: 1rem; }
 .app .state { color: var(--soft); }
 footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; color: var(--soft); font-size: 0.9375rem; }
+
+/* Home page */
+.home header { position: relative; overflow: hidden; padding: 0; }
+.home main, .home footer, .home .in { max-width: 64rem; }
+.home .in { position: relative; min-height: min(40rem, 88svh); display: flex; flex-direction: column; justify-content: flex-end; padding-top: 5rem; padding-bottom: 3.5rem; }
+.home h1 { font-size: clamp(3.25rem, 10.5vw, 7.5rem); line-height: 0.92; max-width: 8ch; }
+.home header p { max-width: 27rem; }
+.home header .links { margin-top: 1.75rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-weight: 600; font-size: 1.0625rem; }
+.links a { padding: 0.625rem 0; }
+.land { position: absolute; inset: 0; width: 100%; height: 100%; }
+.land .c, .land .i { fill: none; stroke: #a87400; stroke-width: 1.1; opacity: 0.55; }
+.land .i { stroke-width: 2.2; opacity: 0.8; }
+.land .peak { fill: #14213d; }
+.land text { font: 700 19px "Schibsted Grotesk", system-ui, sans-serif; fill: #14213d; paint-order: stroke; stroke: #ffc629; stroke-width: 7px; stroke-linejoin: round; }
+.row { display: grid; grid-template-columns: 15rem 1fr; gap: 0 3rem; border-top: 1px solid var(--line); padding: 3rem 0; }
+.row:first-child { border-top: 0; }
+.row h2 { margin: 0; }
+.row > div > :last-child { margin-bottom: 0; }
+.row p, .row li { max-width: 38rem; }
+.row h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; margin: 0 0 0.25rem; }
+.row .state { color: var(--soft); }
+.plain { list-style: none; margin: 0 0 1rem; padding: 0; }
+.plain li { padding: 0.5rem 0; }
+.home footer { margin-top: 0; }
+.mail { font-size: clamp(1.125rem, 4.4vw, 1.75rem); font-weight: 700; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+@media (min-width: 64.01rem) { .land { mask-image: linear-gradient(to right, rgb(0 0 0 / 0.4) 30%, #000 50%); } }
+@media (max-width: 64rem) {
+  /* The hills move above the name, where nothing is written. */
+  .home .in { min-height: 0; padding-top: 25rem; padding-bottom: 2.5rem; }
+  .land { height: 26rem; inset: 0 0 auto; }
+}
+@media (max-width: 50rem) {
+  .row { grid-template-columns: 1fr; gap: 0.75rem; padding: 2.25rem 0; }
+  .row h2 { font-size: 1.125rem; color: var(--soft); }
+  .home .in { padding-top: 17rem; }
+  .land { height: 19rem; }
+  .land text { font-size: 30px; stroke-width: 10px; }
+}
