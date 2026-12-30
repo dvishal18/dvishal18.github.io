@@ -1,18 +1,16 @@
 @font-face { font-family: "Schibsted Grotesk"; src: url("schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
-:root { --paper: #fff; --ink: #14213d; --soft: #4d5872; --line: #d9deea; --hoodie: #ffc629; --link: #1d4ed8; }
-@media (prefers-color-scheme: dark) { :root { --paper: #111a30; --ink: #f2f5fc; --soft: #b3bdd4; --line: #33405f; --link: #9dbbff; } }
+:root { --paper: #fff; --ink: #1b1f4b; --soft: #53577e; --line: #dcdff0; --coral: #ff7a63; --link: #3438c4; }
+@media (prefers-color-scheme: dark) { :root { --paper: #14173a; --ink: #f3f3ff; --soft: #b6badb; --line: #383d72; --link: #aeb6ff; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 main, footer, .in { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem; }
 a { color: var(--link); text-underline-offset: 0.2em; }
-a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
-header { background: var(--hoodie); color: #14213d; padding: 4.5rem 0 3.5rem; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+header { background: var(--coral); color: #1b1f4b; padding: 4.5rem 0 3.5rem; }
 header a { color: inherit; }
 h1 { font-size: clamp(2.5rem, 9vw, 4.75rem); line-height: 1; letter-spacing: -0.035em; margin: 0 0 1.25rem; font-weight: 800; text-wrap: balance; }
 header p { font-size: 1.25rem; line-height: 1.5; margin: 0; max-width: 32rem; }
 h2 { font-size: 1.5rem; line-height: 1.25; margin: 3.5rem 0 0.75rem; letter-spacing: -0.015em; }
 h3 { font-size: 1.125rem; margin: 2rem 0 0.25rem; }
 p { margin: 0 0 1rem; }
-.app { border-top: 3px solid var(--ink); padding-top: 1rem; }
-.app .state { color: var(--soft); }
 footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; color: var(--soft); font-size: 0.9375rem; }
