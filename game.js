@@ -18,7 +18,7 @@ const PLACES = [
   ['paynearby', 'laptop', '#2fbf95', 'People booked their trains and flights here.', 60],
   ['nec', 'suit', '#4f62d8', 'My team builds maps for people who come to help.', 236],
   ['agents', 'rocket', '#ff7a63', 'They do the typing. I ask the questions.', 222],
-  ['wakesquad', 'rocket', '#2fbf95', 'My own app. It wakes the whole team.', -30],
+  ['hereyet', 'rocket', '#2fbf95', 'My own app. It wakes the whole team.', -30],
   ['garage', 'teal', '#12908f', 'What I build when nobody asks me to.', 232],
   ['library', 'blue', '#c2406b', 'Everything I got wrong first, written down.', 236],
   ['letterbox', 'blue', '#ff5a4a', 'You made it. Now tell me about you.', 150],

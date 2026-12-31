@@ -423,7 +423,7 @@ const BUILDINGS = {
     door(196, '#12a39a', 84, 150);
   },
 
-  wakesquad(near) {
+  hereyet(near) {
     const awake = near > 0;
     for (const x of [-280, 290]) {
       line([[x, 0], [x, -470]], '#3a3f78', 11);
@@ -487,7 +487,7 @@ const BUILDINGS = {
     });
     box(20, -262, 220, 54, INK, 8);
     line([[44, -208], [44, -166]], INK, 0.01);
-    sign('WakeSquad', 130, -234, 32);
+    sign('HereYet', 130, -234, 32);
   },
 
   garage() {
